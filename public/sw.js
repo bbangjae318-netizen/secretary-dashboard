@@ -1,12 +1,14 @@
 /* 또굽네치킨 비서실 서비스 워커 — 오프라인이어도 마지막 화면은 열린다 */
 const CACHE = 'togup-office-v1';
+// 배포 경로(루트 또는 /repo-name/)에 맞춰 상대 경로로 계산한다.
+const BASE = new URL('./', self.location).pathname;
 const SHELL = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/icons/icon-192.png',
-  '/images/office-basic.png',
-  '/images/office-clay.png',
+  BASE,
+  `${BASE}index.html`,
+  `${BASE}manifest.webmanifest`,
+  `${BASE}icons/icon-192.png`,
+  `${BASE}images/office-basic.png`,
+  `${BASE}images/office-clay.png`,
 ];
 
 self.addEventListener('install', (event) => {
@@ -46,7 +48,7 @@ self.addEventListener('fetch', (event) => {
         return response;
       })
       .catch(() =>
-        caches.match(request).then((hit) => hit || caches.match('/index.html').then((page) => page || Response.error())),
+        caches.match(request).then((hit) => hit || caches.match(`${BASE}index.html`).then((page) => page || Response.error())),
       ),
   );
 });
