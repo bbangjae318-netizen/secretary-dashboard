@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { asset } from '../lib/assets';
 
 interface Props {
   pin: string;
@@ -63,7 +64,7 @@ export function LockScreen({ pin, isDefaultPin, onUnlock }: Props) {
   return (
     <div className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-6 py-10">
       <img
-        src="/images/office-basic.png"
+        src={asset('/images/office-basic.png')}
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover opacity-25 blur-[3px]"
@@ -75,7 +76,7 @@ export function LockScreen({ pin, isDefaultPin, onUnlock }: Props) {
           <div className="relative">
             <span className="absolute inset-0 -z-10 rounded-full bg-[#ffe6b6] blur-xl" />
             <img
-              src="/images/char-chicken.png"
+              src={asset('/images/char-chicken.png')}
               alt="또굽네치킨"
               className="h-[92px] w-[92px] anim-bob-slow drop-shadow-[0_10px_16px_rgba(150,100,30,0.25)]"
             />

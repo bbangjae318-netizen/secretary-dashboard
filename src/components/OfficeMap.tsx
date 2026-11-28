@@ -1,5 +1,6 @@
 import { ROOMS } from '../lib/rooms';
 import type { RoomId, RoomStat, StyleKey } from '../lib/types';
+import { asset } from '../lib/assets';
 
 interface Props {
   style: StyleKey;
@@ -10,11 +11,11 @@ interface Props {
 
 const images: Record<StyleKey, { src: string; alt: string }> = {
   basic: {
-    src: '/images/office-basic.png',
+    src: asset('/images/office-basic.png'),
     alt: '따뜻한 나무 바닥의 아이소메트릭 비서실 — 지휘실·제작실·센터실·생활실·라운지',
   },
   clay: {
-    src: '/images/office-clay.png',
+    src: asset('/images/office-clay.png'),
     alt: '클레이 질감으로 표현한 아이소메트릭 비서실 — 지휘실·제작실·센터실·생활실·라운지',
   },
 };

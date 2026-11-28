@@ -1,4 +1,5 @@
 import type { RoomId } from './types';
+import { asset } from './assets';
 
 export interface Shortcut {
   label: string;
@@ -36,7 +37,7 @@ export const ROOMS: RoomConfig[] = [
     role: '총괄 비서',
     accent: '#e39c2b',
     tint: '#fdf0d6',
-    avatar: '/images/char-chicken.png',
+    avatar: asset('/images/char-chicken.png'),
     pin: { x: 29.5, y: 37 },
     pinClay: { x: 29.5, y: 38.5 },
     shortcuts: [
@@ -55,7 +56,7 @@ export const ROOMS: RoomConfig[] = [
     role: '영상 제작 비서',
     accent: '#dd7a5d',
     tint: '#fce9e1',
-    avatar: '/images/char-bear.png',
+    avatar: asset('/images/char-bear.png'),
     pin: { x: 72, y: 37.5 },
     pinClay: { x: 72, y: 39 },
     shortcuts: [
@@ -85,7 +86,7 @@ export const ROOMS: RoomConfig[] = [
     role: '센터 비서',
     accent: '#5c9e7d',
     tint: '#e7f4ec',
-    avatar: '/images/char-rabbit.png',
+    avatar: asset('/images/char-rabbit.png'),
     pin: { x: 21.5, y: 71 },
     pinClay: { x: 21, y: 72 },
     shortcuts: [
@@ -114,7 +115,7 @@ export const ROOMS: RoomConfig[] = [
     role: '생활 비서',
     accent: '#6f9bc4',
     tint: '#e9f1f9',
-    avatar: '/images/char-puppy.png',
+    avatar: asset('/images/char-puppy.png'),
     pin: { x: 80.5, y: 63 },
     pinClay: { x: 80.5, y: 64.5 },
     shortcuts: [
@@ -132,7 +133,7 @@ export const ROOMS: RoomConfig[] = [
     role: '라운지 비서',
     accent: '#a98bb5',
     tint: '#f2ebf7',
-    avatar: '/images/char-cat.png',
+    avatar: asset('/images/char-cat.png'),
     pin: { x: 52, y: 71 },
     pinClay: { x: 52, y: 72 },
     shortcuts: [
