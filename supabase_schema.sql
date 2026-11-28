@@ -98,6 +98,13 @@ create policy "비서실 할일 전체 접근"
   on public.secretary_todos for all to anon, authenticated
   using (true) with check (true);
 
+-- RLS 정책만으로는 REST 접근이 안 된다(42501 permission denied).
+-- 프로젝트에 기본 권한(ALTER DEFAULT PRIVILEGES)이 걸려 있지 않으면 아래 GRANT가 필요하다.
+-- 2026-11-28 실제로 이 부분이 빠져 anon 키로 조회가 401로 막혔던 적이 있어 명시해 둔다.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.secretary_todos to anon, authenticated;
+grant select, insert, update, delete on public.secretary_rooms to anon, authenticated;
+
 -- ------------------------------------------------------------
 -- 5) 방 5개 + 비서 정보 시드
 -- ------------------------------------------------------------
