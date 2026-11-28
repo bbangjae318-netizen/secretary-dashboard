@@ -1,0 +1,26 @@
+{
+  "name": "또굽네치킨 비서실",
+  "short_name": "비서실",
+  "description": "영재님 전용 또굽네치킨 비서실 — 5개 방에서 비서들이 오늘 할 일을 챙깁니다.",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf4e3",
+  "theme_color": "#fdf4e3",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "지휘실", "url": "/?room=hq" },
+    { "name": "유튜브 제작실", "url": "/?room=studio" }
+  ]
+}
